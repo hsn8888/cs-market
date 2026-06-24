@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stock — cs-market</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Minimal Apple-style site showing live stock info" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">cs-market</div>
+    <nav class="nav">
+      <a href="#">Mac</a>
+      <a href="#">iPhone</a>
+      <a href="#">Watch</a>
+      <a href="#">Stocks</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="card">
+      <h1 class="title">Live Stock Info</h1>
+
+      <div class="controls">
+        <input id="symbol" value="AAPL" placeholder="Symbol (e.g., AAPL)" />
+        <button id="fetchBtn">Get Quote</button>
+      </div>
+
+      <div id="status" class="status">Enter a symbol and press Get Quote</div>
+
+      <div id="quote" class="quote hidden">
+        <div class="row"><span class="label">Symbol</span><span id="q-symbol"></span></div>
+        <div class="row"><span class="label">Price</span><span id="q-price"></span></div>
+        <div class="row"><span class="label">Change</span><span id="q-change"></span></div>
+        <div class="row"><span class="label">Timestamp</span><span id="q-time"></span></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
